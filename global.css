@@ -1,3 +1,12 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* NativeWind Dark Mode Support */
+@layer base {
+  html {
+    @apply bg-white dark:bg-gray-900;
+    @apply text-gray-900 dark:text-white;
+  }
+}
+
